@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock Face</title>
+    <link rel="stylesheet" href="clock-style.css">
+</head>
+<body>
+    <div class="clock-container">
+        <div id="date-display" class="date">Loading date...</div>
+        
+        <div class="time-wrapper">
+            <span id="hours">00</span>
+            <span class="colon">:</span>
+            <span id="minutes">00</span>
+            <span class="colon">:</span>
+            <span id="seconds">00</span>
+            <span id="ampm" class="ampm">AM</span>
+        </div>
+
+        <button id="format-toggle" class="toggle-btn">Switch to 24-Hour</button>
+    </div>
+
+    <script src="clock.js"></script>
+</body>
+</html>
